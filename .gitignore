@@ -1,0 +1,17 @@
+# Entornos virtuales, dependencias y binarios
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.next/
+*.exe
+
+# Variables de entorno (usa .env.example como plantilla)
+.env
+.env.*
+!.env.example
+
+# n8n
+n8n-workflows/
